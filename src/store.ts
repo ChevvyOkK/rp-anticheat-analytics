@@ -77,13 +77,11 @@ const SCHEMA = [
   ORDER BY (character_id, flagged_at, id)`,
 ];
 
-const seconds = (iso: string): number => Date.parse(iso) / 1000;
-
 function toEventRow(event: GameEvent): Record<string, unknown> {
   const { payload } = event;
   return {
     id: event.id,
-    event_time: seconds(event.at),
+    event_time: event.at,
     type: event.type,
     character_id: payload.characterId,
     player_name: payload.playerName,
@@ -115,7 +113,11 @@ export class ClickHouseStore implements EventSink, Analytics {
     const client = createClient({
       ...credentials,
       database: config.clickhouseDatabase,
-      clickhouse_settings: { output_format_json_quote_64bit_integers: 0 },
+      // best_effort parses the ISO 8601 timestamps of the messages as they are.
+      clickhouse_settings: {
+        output_format_json_quote_64bit_integers: 0,
+        date_time_input_format: 'best_effort',
+      },
     });
     for (const query of SCHEMA) await client.command({ query });
     return new ClickHouseStore(client);
@@ -137,7 +139,7 @@ export class ClickHouseStore implements EventSink, Analytics {
       format: 'JSONEachRow',
       values: flags.map((f) => ({
         id: f.id,
-        flagged_at: f.at.getTime() / 1000,
+        flagged_at: f.at.toISOString(),
         rule: f.rule,
         character_id: f.characterId,
         player_name: f.playerName,
