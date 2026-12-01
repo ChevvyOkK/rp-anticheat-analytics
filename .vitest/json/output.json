@@ -1,0 +1,624 @@
+{
+  "numTotalTestSuites": 19,
+  "numPassedTestSuites": 19,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 49,
+  "numPassedTests": 49,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796154148396,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["HTTP API"],
+          "fullName": "HTTP API reports pipeline stats on /api/health",
+          "status": "passed",
+          "title": "reports pipeline stats on /api/health",
+          "duration": 45.40090000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["HTTP API"],
+          "fullName": "HTTP API applies defaults and rejects out-of-range query values",
+          "status": "passed",
+          "title": "applies defaults and rejects out-of-range query values",
+          "duration": 4.187099999999873,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["HTTP API"],
+          "fullName": "HTTP API returns a player card, 404 for unknown and 400 for bad ids",
+          "status": "passed",
+          "title": "returns a player card, 404 for unknown and 400 for bad ids",
+          "duration": 2.18100000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796154149706,
+      "endTime": 1796154149762.181,
+      "status": "passed",
+      "message": "",
+      "name": "C:/lol/Portfolio/rp-anticheat-analytics/tests/api.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["BatchBuffer"],
+          "fullName": "BatchBuffer flushes when the batch is full",
+          "status": "passed",
+          "title": "flushes when the batch is full",
+          "duration": 8.497700000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["BatchBuffer"],
+          "fullName": "BatchBuffer flushes a partial batch after the interval",
+          "status": "passed",
+          "title": "flushes a partial batch after the interval",
+          "duration": 4.146500000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["BatchBuffer"],
+          "fullName": "BatchBuffer reports a failed batch to onError and keeps going",
+          "status": "passed",
+          "title": "reports a failed batch to onError and keeps going",
+          "duration": 1.8188000000000102,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["BatchBuffer"],
+          "fullName": "BatchBuffer does nothing when empty",
+          "status": "passed",
+          "title": "does nothing when empty",
+          "duration": 1.511199999999974,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796154148910,
+      "endTime": 1796154148926.5112,
+      "status": "passed",
+      "message": "",
+      "name": "C:/lol/Portfolio/rp-anticheat-analytics/tests/batcher.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent accepts well-formed events",
+          "status": "passed",
+          "title": "accepts well-formed events",
+          "duration": 4.233799999999974,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent survives a JSON round trip",
+          "status": "passed",
+          "title": "survives a JSON round trip",
+          "duration": 2.011099999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects null",
+          "status": "passed",
+          "title": "rejects null",
+          "duration": 0.5206999999999766,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects array",
+          "status": "passed",
+          "title": "rejects array",
+          "duration": 0.3757999999999697,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects unknown type",
+          "status": "passed",
+          "title": "rejects unknown type",
+          "duration": 0.40440000000000964,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects bad id",
+          "status": "passed",
+          "title": "rejects bad id",
+          "duration": 0.41910000000001446,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects bad date",
+          "status": "passed",
+          "title": "rejects bad date",
+          "duration": 0.22980000000001155,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects missing payload",
+          "status": "passed",
+          "title": "rejects missing payload",
+          "duration": 0.18909999999999627,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects NaN coordinate",
+          "status": "passed",
+          "title": "rejects NaN coordinate",
+          "duration": 0.35489999999998645,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects huge coordinate",
+          "status": "passed",
+          "title": "rejects huge coordinate",
+          "duration": 0.3196999999999548,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects fractional money",
+          "status": "passed",
+          "title": "rejects fractional money",
+          "duration": 0.14589999999998327,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects zero character",
+          "status": "passed",
+          "title": "rejects zero character",
+          "duration": 0.16800000000000637,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["parseGameEvent"],
+          "fullName": "parseGameEvent rejects long name",
+          "status": "passed",
+          "title": "rejects long name",
+          "duration": 0.17270000000002028,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["createAlert"],
+          "fullName": "createAlert builds the envelope the Discord bridge already understands",
+          "status": "passed",
+          "title": "builds the envelope the Discord bridge already understands",
+          "duration": 0.5354999999999563,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796154148913,
+      "endTime": 1796154148924.5354,
+      "status": "passed",
+      "message": "",
+      "name": "C:/lol/Portfolio/rp-anticheat-analytics/tests/contract.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["speed rule"],
+          "fullName": "speed rule does not flag a sprinting player",
+          "status": "passed",
+          "title": "does not flag a sprinting player",
+          "duration": 6.7198999999999955,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["speed rule"],
+          "fullName": "speed rule flags movement above the limit",
+          "status": "passed",
+          "title": "flags movement above the limit",
+          "duration": 3.0639999999999645,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["speed rule"],
+          "fullName": "speed rule uses all three axes",
+          "status": "passed",
+          "title": "uses all three axes",
+          "duration": 0.6523000000000252,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["speed rule"],
+          "fullName": "speed rule ignores samples closer together than the minimum interval",
+          "status": "passed",
+          "title": "ignores samples closer together than the minimum interval",
+          "duration": 0.6643000000000256,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["speed rule"],
+          "fullName": "speed rule ignores out-of-order samples and keeps the newer position",
+          "status": "passed",
+          "title": "ignores out-of-order samples and keeps the newer position",
+          "duration": 0.6043999999999983,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["speed rule"],
+          "fullName": "speed rule tracks players independently",
+          "status": "passed",
+          "title": "tracks players independently",
+          "duration": 0.4322999999999979,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["teleport rule"],
+          "fullName": "teleport rule flags a long jump in a short time as teleport, not as speed",
+          "status": "passed",
+          "title": "flags a long jump in a short time as teleport, not as speed",
+          "duration": 0.8256000000000085,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["teleport rule"],
+          "fullName": "teleport rule treats a long jump after a gap above the teleport window as a speed question only",
+          "status": "passed",
+          "title": "treats a long jump after a gap above the teleport window as a speed question only",
+          "duration": 0.44020000000000437,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["teleport rule"],
+          "fullName": "teleport rule does not flag a long jump after a very long gap (respawn, loading screen)",
+          "status": "passed",
+          "title": "does not flag a long jump after a very long gap (respawn, loading screen)",
+          "duration": 0.47939999999999827,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["money spike rule"],
+          "fullName": "money spike rule sums gains inside the window",
+          "status": "passed",
+          "title": "sums gains inside the window",
+          "duration": 1.2641999999999598,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["money spike rule"],
+          "fullName": "money spike rule forgets gains older than the window",
+          "status": "passed",
+          "title": "forgets gains older than the window",
+          "duration": 0.4268999999999892,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["money spike rule"],
+          "fullName": "money spike rule does not count spending",
+          "status": "passed",
+          "title": "does not count spending",
+          "duration": 0.28190000000000737,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["money spike rule"],
+          "fullName": "money spike rule flags a single huge payout",
+          "status": "passed",
+          "title": "flags a single huge payout",
+          "duration": 0.28359999999997854,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["event rate rule"],
+          "fullName": "event rate rule flags more events than the limit inside the window",
+          "status": "passed",
+          "title": "flags more events than the limit inside the window",
+          "duration": 0.9236999999999966,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["event rate rule"],
+          "fullName": "event rate rule accepts exactly the limit",
+          "status": "passed",
+          "title": "accepts exactly the limit",
+          "duration": 0.6100999999999885,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["event rate rule"],
+          "fullName": "event rate rule accepts the same count spread over a longer time",
+          "status": "passed",
+          "title": "accepts the same count spread over a longer time",
+          "duration": 2.60390000000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["cooldown"],
+          "fullName": "cooldown raises one flag per rule inside the cooldown and again after it",
+          "status": "passed",
+          "title": "raises one flag per rule inside the cooldown and again after it",
+          "duration": 1.1691000000000145,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["cooldown"],
+          "fullName": "cooldown keeps cooldowns separate per rule",
+          "status": "passed",
+          "title": "keeps cooldowns separate per rule",
+          "duration": 0.625,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["state cleanup"],
+          "fullName": "state cleanup drops idle players during a sweep",
+          "status": "passed",
+          "title": "drops idle players during a sweep",
+          "duration": 20.34140000000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796154148911,
+      "endTime": 1796154148954.3413,
+      "status": "passed",
+      "message": "",
+      "name": "C:/lol/Portfolio/rp-anticheat-analytics/tests/detector.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["generateEvents"],
+          "fullName": "generateEvents is deterministic for a seed",
+          "status": "passed",
+          "title": "is deterministic for a seed",
+          "duration": 330.44640000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["generateEvents"],
+          "fullName": "generateEvents produces only valid, time-ordered events with unique ids",
+          "status": "passed",
+          "title": "produces only valid, time-ordered events with unique ids",
+          "duration": 104.50540000000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["generateEvents"],
+          "fullName": "generateEvents is flagged exactly for the scripted cheaters by the default rules",
+          "status": "passed",
+          "title": "is flagged exactly for the scripted cheaters by the default rules",
+          "duration": 90.38029999999992,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["generateEvents"],
+          "fullName": "generateEvents holds for other seeds too",
+          "status": "passed",
+          "title": "holds for other seeds too",
+          "duration": 316.8958,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796154148929,
+      "endTime": 1796154149771.8958,
+      "status": "passed",
+      "message": "",
+      "name": "C:/lol/Portfolio/rp-anticheat-analytics/tests/generator.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["Pipeline"],
+          "fullName": "Pipeline stores a batch, publishes alerts and only then acknowledges",
+          "status": "passed",
+          "title": "stores a batch, publishes alerts and only then acknowledges",
+          "duration": 16.157200000000046,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Pipeline"],
+          "fullName": "Pipeline sends malformed messages to dead-letters without requeueing",
+          "status": "passed",
+          "title": "sends malformed messages to dead-letters without requeueing",
+          "duration": 1.052000000000021,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Pipeline"],
+          "fullName": "Pipeline requeues the whole batch when ClickHouse fails",
+          "status": "passed",
+          "title": "requeues the whole batch when ClickHouse fails",
+          "duration": 1.4209999999999923,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["Pipeline"],
+          "fullName": "Pipeline requeues when the broker does not confirm an alert",
+          "status": "passed",
+          "title": "requeues when the broker does not confirm an alert",
+          "duration": 0.8653000000000475,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": ["toAlert"],
+          "fullName": "toAlert truncates the name to the bridge contract limit",
+          "status": "passed",
+          "title": "truncates the name to the bridge contract limit",
+          "duration": 0.7105999999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796154148924,
+      "endTime": 1796154148944.7107,
+      "status": "passed",
+      "message": "",
+      "name": "C:/lol/Portfolio/rp-anticheat-analytics/tests/pipeline.test.ts"
+    }
+  ]
+}
